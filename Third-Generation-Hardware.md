@@ -1,5 +1,3 @@
-### FLIR One Third Generation Hardware
-
 A small dongle like the [[second generation|Second-Generation-Hardware]], but now the Android version uses a USB-C connector instead of MicroUSB, and is therefore reversible like the Lightning version. This allows it to be connected with the sensor and camera facing away from the user regardless of the brand/model of Android device it is connected to.
 
 There is no MicroUSB version of the normal third generation hardware, however a MicroUSB version of the [[FLIR One Pro]], which is technically part of the third generation, is available.
