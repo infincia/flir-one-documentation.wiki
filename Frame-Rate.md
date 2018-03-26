@@ -1,5 +1,3 @@
-### Frame rate
-
 All FLIR One hardware has a maximum frame rate of ~8.7Hz, controlled by the Lepton module inside. 
 
 The [[microbolometer|https://en.wikipedia.org/wiki/Microbolometer]] sensor *inside* the Lepton is refreshed at a higher frame rate, but the Lepton module will only *output* < 9fps of thermal image data, regardless of the apparent frame rate.
