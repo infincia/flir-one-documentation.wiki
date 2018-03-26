@@ -1,5 +1,3 @@
-### FLIR One Second Generation Hardware
-
 These are small dongles that plug in to the bottom of the phone rather than cases designed to fit a particular phone like the [[first generation|First-Generation-Hardware]].
 
 FLIR released 2 different models: a MicroUSB version for Android, as well as a Lightning version for the iPhone. The 2 versions are largely identical, the main difference is the connector.
